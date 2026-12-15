@@ -28,7 +28,7 @@
         <dependency>
             <groupId>org.json</groupId>
             <artifactId>json</artifactId>
-            <version>20240303</version>
+            <version>20260719</version>
         </dependency>
     </dependencies>
 
@@ -79,11 +79,11 @@
     <repositories>
         <repository>
             <id>central</id>
-            <url>http://support.jennifersoft.com:8081/nexus/content/groups/public</url>
+            <url>https://repo.maven.apache.org/maven2</url>
         </repository>
         <repository>
-            <id>mvnrepository</id>
-            <url>https://repo1.maven.org/maven2</url>
+            <id>jennifersoft</id>
+            <url>https://maven.jennifersoft.com/nexus/content/groups/public</url>
         </repository>
     </repositories>
 
