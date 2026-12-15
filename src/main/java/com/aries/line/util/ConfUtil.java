@@ -42,7 +42,11 @@ public class ConfUtil {
 	}
 
 	public static LineProp _getProperties() {
-		lineProperties.setLineToken(getValue("line_token", "plmkl30swb57RpEPSIwhADFfJVdvbD3umsUQaEDl8LK"));
+		String token = getValue("line_token", null);
+		if (token == null || token.trim().isEmpty()) {
+			throw new IllegalStateException("Configure line_token before running the sample.");
+		}
+		lineProperties.setLineToken(token);
 		lineProperties.setStickerPackageId(getValue("stickerPackageId", ""));
 		lineProperties.setStickerId(getValue("stickerId", ""));
 		lineProperties.setNotificationDisabled(getValue("notificationDisabled", "false"));
